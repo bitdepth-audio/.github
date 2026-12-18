@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://bitdepth.audio">Website</a> ·
-  <a href="https://ryanbahan.gumroad.com/l/bloom">Early access</a> ·
+  <a href="https://shop.bitdepth.audio/products/bloom">Early access</a> ·
   <a href="https://discord.com/invite/Pzs5bxfKk">Discord</a> ·
   <a href="https://www.reddit.com/r/bitdepth_audio/">r/bitdepth_audio</a> ·
   <a href="https://www.youtube.com/@bitdepth_audio">YouTube</a>
@@ -33,6 +33,6 @@
 
 ## Get involved
 
-- **Try Bloom:** [early access](https://ryanbahan.gumroad.com/l/bloom). Runs on Apple Silicon Macs (macOS 11+) today; Windows and Linux are coming.
+- **Try Bloom:** [early access](https://shop.bitdepth.audio/products/bloom). Runs on Apple Silicon Macs (macOS 11+) today; Windows and Linux are coming.
 - **Tell me what breaks:** [Discord](https://discord.com/invite/Pzs5bxfKk) or [r/bitdepth_audio](https://www.reddit.com/r/bitdepth_audio/).
 - **Plugin developers:** Stave is for you. Open an issue or a discussion on [stave](https://github.com/bitdepth-audio/stave).
